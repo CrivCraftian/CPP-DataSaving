@@ -1,0 +1,7 @@
+﻿  FileLoader.cpp
+A:\Personal\Programming\2Hours\SavingData\DataSaving\DataSaving\src\FileLoader.cpp(156,12): warning C4834: discarding return value of function with [[nodiscard]] attribute
+A:\Personal\Programming\2Hours\SavingData\DataSaving\DataSaving\src\FileLoader.cpp(165,12): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  Source.cpp
+  Generating Code...
+A:\Personal\Programming\2Hours\SavingData\DataSaving\DataSaving\src\FileLoader.cpp(203,1): warning C4715: 'FileLoader::ConvertData': not all control paths return a value
+  DataSaving.vcxproj -> A:\Personal\Programming\2Hours\SavingData\DataSaving\x64\Debug\DataSaving.exe

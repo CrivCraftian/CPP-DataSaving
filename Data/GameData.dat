@@ -1,0 +1,18 @@
+Levels {
+	Church {
+		Temperature = "21.2"
+	}
+}
+Monster {
+	Inventory {
+		Bow {
+			Durability = "20"
+		}
+		Sword {
+			Damage = "20"
+		}
+	}
+}
+Player {
+	name = "Criv"
+}
